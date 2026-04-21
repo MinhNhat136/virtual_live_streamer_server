@@ -1,0 +1,33 @@
+server:
+  host: "0.0.0.0"
+  port: 8000
+
+ollama:
+  base_url: "http://localhost:11434"
+  model: "llama3"
+  timeout_seconds: 30
+
+tts:
+  model: "tts-1"
+  voice: "shimmer"
+  response_format: "mp3"
+  timeout_seconds: 30
+
+pomdoro:
+  focus_minutes: 25
+  short_break_minutes: 5
+  long_break_minutes: 15
+  long_break_interval: 4
+
+obs:
+  websocket_host: "192.168.1.100"
+  websocket_port: 4455
+  scene_name: "Main Scene"
+
+audio2face:
+  grpc_host: "localhost"
+  grpc_port: 50051
+
+audio2gesture:
+  grpc_host: "localhost"
+  grpc_port: 50052

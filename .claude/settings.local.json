@@ -1,0 +1,10 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "http://localhost:20128/v1",
+    "ANTHROPIC_API_KEY": "sk-e3e32178efd9369d-cdfyva-caa2ce46",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "ollama/minimax-m2.7",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "ollama/minimax-m2.7",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "ollama/minimax-m2.7"
+  },
+  "enabledPlugins": {}
+}
